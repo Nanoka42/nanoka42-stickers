@@ -1,5 +1,9 @@
 # 七叶动态贴纸 · Nanoka42 GIF Stickers
 
+![七叶动态贴纸封面图 cover image for Nanoka42 GIF Stickers](./nanoka42-stickers-cover-v261128.png)
+
+（GPT-6.2 Astra 协助制作了封面图。GPT-6.2 Astra assisted in making the cover image. ）
+
 ## 中文
 
 真理院七叶（Nanoka42）、天使七叶（Angel Nanoka）和恶魔七叶（Demon Nanoka）各有 187 个同名表情。每个角色一个 ZIP。GIF 均为 500 × 500 像素，透明背景，每帧 30 毫秒（33⅓ fps）。
